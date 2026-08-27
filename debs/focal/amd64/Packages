@@ -463,3 +463,24 @@ Description: Display QR Codes in terminal (program)
  This package contains the command line program qrterminal.
 Original-Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
 
+Package: yq
+Version: 3.1.0-3~uh~focal1
+Architecture: all
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Installed-Size: 70
+Depends: jq, python3-argcomplete, python3-toml, python3-xmltodict, python3-yaml, python3:any
+Filename: ./yq_3.1.0-3~uh~focal1_all.deb
+Size: 16716
+MD5sum: d9bc5613f11e7327324265cda54f066d
+SHA1: b7d5818a0819e2feabd79d8e7f27cfbd386927c4
+SHA256: 52bf499f7ad79c2cc9c06b333364255c2965221c100d305c0358dfec1c64fbb0
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://github.com/kislyuk/yq
+Description: Command-line YAML processor - jq wrapper for YAML documents
+ yq transcodes YAML documents to JSON and passes them to jq. The
+ package also includes xq, which transcodes XML to JSON using
+ xmltodict and pipes it to jq, and tomlq, which uses the toml library
+ to transcode TOML to JSON, then pipes it to jq
+
