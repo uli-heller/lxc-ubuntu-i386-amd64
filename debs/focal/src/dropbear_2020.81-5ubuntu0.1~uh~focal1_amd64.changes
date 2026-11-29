@@ -1,0 +1,47 @@
+Format: 1.8
+Date: Thu, 19 Nov 2026 11:25:10 +0000
+Source: dropbear
+Binary: dropbear dropbear-bin dropbear-initramfs dropbear-run
+Architecture: source amd64 all
+Version: 2020.81-5ubuntu0.1~uh~focal1
+Distribution: focal
+Urgency: medium
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Changed-By: Uli Heller <uli@heller.cool>
+Description:
+ dropbear   - lightweight SSH2 server and client - startup scripts
+ dropbear-bin - lightweight SSH2 server and client - command line tools
+ dropbear-initramfs - lightweight SSH2 server and client - initramfs integration
+ dropbear-run - transitional dummy package for dropbear
+Changes:
+ dropbear (2020.81-5ubuntu0.1~uh~focal1) focal; urgency=medium
+ .
+   * Repackaged for focal
+Checksums-Sha1:
+ cde7ead2d7f87ef1fa470e8efa01cf3c247fd8fc 1811 dropbear_2020.81-5ubuntu0.1~uh~focal1.dsc
+ 4e82177bca5bf3cdba8a144a152507fd0409819f 34572 dropbear_2020.81-5ubuntu0.1~uh~focal1.debian.tar.xz
+ a02d656bf010596570e097646e530a4f7bc500b7 471128 dropbear-bin-dbgsym_2020.81-5ubuntu0.1~uh~focal1_amd64.ddeb
+ 7d756a62f75e05be9c84ceb2dfbb3da3831c4a39 130024 dropbear-bin_2020.81-5ubuntu0.1~uh~focal1_amd64.deb
+ 5e18d7ffd149d39465f97e27810c99fdf88ca1c9 23828 dropbear-initramfs_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ 9f192b1236c3da6717f78122c892127edf128aab 17040 dropbear-run_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ eb440ad5bd6cbb76e8c469f6eff95d81c8b04888 21764 dropbear_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ 20922b0041672909904a1bbf3fb355b23e6d973f 7083 dropbear_2020.81-5ubuntu0.1~uh~focal1_amd64.buildinfo
+Checksums-Sha256:
+ d0f34aba735ff6ca5af560fe28a61430cf6e56b9019195d779306fa79677829a 1811 dropbear_2020.81-5ubuntu0.1~uh~focal1.dsc
+ afed85857ff49d7e3e2db6a853c5551eed66ace518a4ac3628aeccae69e87559 34572 dropbear_2020.81-5ubuntu0.1~uh~focal1.debian.tar.xz
+ 636647acb2b826fc50fde4ce9e2be51bba92c3a894332204fef1b4449acc8e5d 471128 dropbear-bin-dbgsym_2020.81-5ubuntu0.1~uh~focal1_amd64.ddeb
+ e0f7a2ffbf6d33af798713918adaf421d467a4898dfba80c85e9f851152c50a5 130024 dropbear-bin_2020.81-5ubuntu0.1~uh~focal1_amd64.deb
+ 2fabf9b553cfc962c7f6d78a29da3fb74f29d9c3bd0e5c32963a6f0b343d844d 23828 dropbear-initramfs_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ b413176e9d80968ce80432dfc77a9e651443b8703f53c3b9d936e003b395271c 17040 dropbear-run_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ 2a05ec1a2b697dacf95d478a75a21d1fbee8e3a60c08ee6232b2d507eb84e6a2 21764 dropbear_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ b7853252b39e379354e0fecc6558ad6dc9944398beb6d2764585a64e5931a290 7083 dropbear_2020.81-5ubuntu0.1~uh~focal1_amd64.buildinfo
+Files:
+ 927e9635b51383f6600109662c6d3fba 1811 net optional dropbear_2020.81-5ubuntu0.1~uh~focal1.dsc
+ f7784435dfcd268f8506ae683c2419e0 34572 net optional dropbear_2020.81-5ubuntu0.1~uh~focal1.debian.tar.xz
+ 2ca4d75b6b8206dd8bdde8f5b40208e2 471128 debug optional dropbear-bin-dbgsym_2020.81-5ubuntu0.1~uh~focal1_amd64.ddeb
+ 3ac55ebd100d4b8e3a59dca7174244f6 130024 net optional dropbear-bin_2020.81-5ubuntu0.1~uh~focal1_amd64.deb
+ 3468136c9facdcfa544fdfd7f079f448 23828 net optional dropbear-initramfs_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ 44bd3565a2b5938d8761ac39b2ba654a 17040 oldlibs optional dropbear-run_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ 0ee89bc82ae201aefadd286f254011cf 21764 net optional dropbear_2020.81-5ubuntu0.1~uh~focal1_all.deb
+ 8c51152825faf265c3ea023693cb9a13 7083 net optional dropbear_2020.81-5ubuntu0.1~uh~focal1_amd64.buildinfo
+Original-Maintainer: Guilhem Moulin <guilhem@debian.org>

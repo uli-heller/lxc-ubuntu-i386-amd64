@@ -20,6 +20,120 @@ Description: debhelper add-on for packaging software written in Go (golang)
  The golang debhelper buildsystem is designed to make packaging programs
  written in Go very simple.
 
+Package: dropbear
+Version: 2020.81-5ubuntu0.1~uh~focal1
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 47
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: dropbear-bin (>= 2020.81-5ubuntu0.1~uh~focal1), lsb-base (>= 3.0-6)
+Suggests: dropbear-initramfs, runit
+Breaks: dropbear-run (<< 2019.78-1~)
+Replaces: dropbear-run (<< 2019.78-1~)
+Filename: ./dropbear_2020.81-5ubuntu0.1~uh~focal1_all.deb
+Size: 21764
+MD5sum: 0ee89bc82ae201aefadd286f254011cf
+SHA1: eb440ad5bd6cbb76e8c469f6eff95d81c8b04888
+SHA256: 2a05ec1a2b697dacf95d478a75a21d1fbee8e3a60c08ee6232b2d507eb84e6a2
+Section: net
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://matt.ucc.asn.au/dropbear/dropbear.html
+Description: lightweight SSH2 server and client - startup scripts
+ dropbear is a SSH 2 server and client designed to be small enough to
+ be used in small memory environments, while still being functional and
+ secure enough for general use.
+ .
+ It implements most required features of the SSH 2 protocol, and other
+ features such as authentication agent forwarding.
+Original-Maintainer: Guilhem Moulin <guilhem@debian.org>
+
+Package: dropbear-bin
+Source: dropbear
+Version: 2020.81-5ubuntu0.1~uh~focal1
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 527
+Depends: libc6 (>= 2.25), libcrypt1 (>= 1:4.1.0), libtomcrypt1 (>= 1.18.2), libtommath1 (>= 1.2.0), zlib1g (>= 1:1.1.4)
+Suggests: openssh-client
+Breaks: dropbear (<< 2015.68-1)
+Replaces: dropbear (<< 2015.68-1)
+Provides: ssh-server
+Filename: ./dropbear-bin_2020.81-5ubuntu0.1~uh~focal1_amd64.deb
+Size: 130024
+MD5sum: 3ac55ebd100d4b8e3a59dca7174244f6
+SHA1: 7d756a62f75e05be9c84ceb2dfbb3da3831c4a39
+SHA256: e0f7a2ffbf6d33af798713918adaf421d467a4898dfba80c85e9f851152c50a5
+Section: net
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://matt.ucc.asn.au/dropbear/dropbear.html
+Description: lightweight SSH2 server and client - command line tools
+ dropbear is a SSH 2 server and client designed to be small enough to
+ be used in small memory environments, while still being functional and
+ secure enough for general use.
+ .
+ It implements most required features of the SSH 2 protocol, and other
+ features such as authentication agent forwarding.
+ .
+ This package provides dropbear, dbclient, dropbearkey and dropbearconvert.
+Original-Maintainer: Guilhem Moulin <guilhem@debian.org>
+
+Package: dropbear-initramfs
+Source: dropbear
+Version: 2020.81-5ubuntu0.1~uh~focal1
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 57
+Depends: busybox | busybox-static, dropbear-bin (>= 2020.81-5ubuntu0.1~uh~focal1), initramfs-tools (>= 0.94), udev
+Recommends: cryptsetup-initramfs
+Breaks: dropbear (<< 2015.68-1)
+Replaces: dropbear (<< 2015.68-1)
+Filename: ./dropbear-initramfs_2020.81-5ubuntu0.1~uh~focal1_all.deb
+Size: 23828
+MD5sum: 3468136c9facdcfa544fdfd7f079f448
+SHA1: 5e18d7ffd149d39465f97e27810c99fdf88ca1c9
+SHA256: 2fabf9b553cfc962c7f6d78a29da3fb74f29d9c3bd0e5c32963a6f0b343d844d
+Section: net
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://matt.ucc.asn.au/dropbear/dropbear.html
+Description: lightweight SSH2 server and client - initramfs integration
+ dropbear is a SSH 2 server and client designed to be small enough to
+ be used in small memory environments, while still being functional and
+ secure enough for general use.
+ .
+ It implements most required features of the SSH 2 protocol, and other
+ features such as authentication agent forwarding.
+ .
+ This package provides initramfs integration.
+Original-Maintainer: Guilhem Moulin <guilhem@debian.org>
+
+Package: dropbear-run
+Source: dropbear
+Version: 2020.81-5ubuntu0.1~uh~focal1
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 26
+Pre-Depends: dpkg (>= 1.17.14)
+Depends: dropbear (>= 2019.78-1~)
+Recommends: dropbear-initramfs (>= 2019.78-1~)
+Breaks: dropbear (<< 2019.78-1~)
+Filename: ./dropbear-run_2020.81-5ubuntu0.1~uh~focal1_all.deb
+Size: 17040
+MD5sum: 44bd3565a2b5938d8761ac39b2ba654a
+SHA1: 9f192b1236c3da6717f78122c892127edf128aab
+SHA256: b413176e9d80968ce80432dfc77a9e651443b8703f53c3b9d936e003b395271c
+Section: oldlibs
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://matt.ucc.asn.au/dropbear/dropbear.html
+Description: transitional dummy package for dropbear
+ This is a transitional dummy package to get upgrading systems to install the
+ dropbear package. It can safely be removed once no other package depends on
+ it.
+Original-Maintainer: Guilhem Moulin <guilhem@debian.org>
+
 Package: gccgo-go
 Source: golang-defaults
 Version: 2:1.22~2build1~uh~focal1
